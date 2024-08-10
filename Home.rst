@@ -90,6 +90,8 @@ To resolve this, the user modifies the CLI arguments to specify absolute paths a
 
 This does work as expected locally, and generates the below diagram.
 
+|example_diagram|
+
 Now the user writes a Github Actions workflow, replacing ``$(pwd)`` with
 ``${{ github.workspace }}``. However, due to the undocumented volume mapping
 described above, this workflow fails to generate the diagram.
@@ -129,3 +131,5 @@ is copied below for future reference:
 .. _plantuml security: https://plantuml.com/security
 .. _github context: https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/contexts#github-context
 .. _dragondive/masadora: https://github.com/dragondive/masadora
+
+.. |example_diagram| image:: https://github.com/user-attachments/assets/d3726189-7b63-4e5b-b4fc-721d78b45570
